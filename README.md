@@ -29,4 +29,7 @@ Prezentarea ecranelor:
 
 --------------------------------------------
 Ecranele principale le gasiti in folderul "Figma png" sub format PNG.
+
 Documentarea este sub forma de PDF, la fel ca si linkul Figma.
+
+Link Figma: https://www.figma.com/design/exikQV5fGAMJ0WfqY1fwI1/Untitled?node-id=1-159&t=cUHt0LU9cv3iGK2l-1
